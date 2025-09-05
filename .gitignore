@@ -1,0 +1,5 @@
+venv/
+my_documents/
+faiss_index/
+~./ssh/
+_pycache__/

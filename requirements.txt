@@ -1,0 +1,10 @@
+faiss_cpu==1.8.0
+fastapi==0.115.6
+langchain
+langchain-community
+langchain-core
+langchain-nvidia-ai-endpoints==0.3.7
+numpy==1.26.4
+sentence-transformers==3.3.1
+unstructured[docx,pdf]==0.16.11 
+pydantic>=2.0.0 

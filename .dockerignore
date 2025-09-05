@@ -1,0 +1,30 @@
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+# Byte-compiled / optimized / DLL files
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# Editor/IDE specific files
+.vscode/
+.idea/
+
+# Git
+.git/
+.gitignore
+
+# Docker specific (don't copy the Dockerfile or .dockerignore into the image itself)
+Dockerfile
+.dockerignore
+
+# Log files
+*.log
+
+
+# Any specific Python scripts you want to exclude
